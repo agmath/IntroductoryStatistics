@@ -976,7 +976,7 @@ ggplot() +
 
 7. $p$-value = `2*pnorm(-2.82, 0, 1)` $\approx$ `r round(2*pnorm(-2.82, 0, 1), 4)`
 
-8. Our observed data is incompatible with the proportion of successful relationships being equal. The relationship success rates differ across the two apps.
+8. Our observed data is incompatible with the proportion of successful relationships being equal. Our evidence suggests the relationship success rates differ across the two apps.
 
 :::::
 
