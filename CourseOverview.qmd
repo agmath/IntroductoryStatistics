@@ -96,11 +96,12 @@ metal %>%
     + Office: Robert Frost Hall, Room 311
     + Drop-In Office Hours (please visit!): 
     
-      + Mondays 9:00am - 10:30am
-      + Thursdays 9:00am - 10:30am
-      + Fridays 11:00am - 1:00pm
+      + Mondays 11:00am - 12:00pm
+      + Thursdays 9:00am - 1:00pm
       
 :::
+
+<!--
       
 ## Class Embedded Tutor
 
@@ -113,6 +114,8 @@ metal %>%
     + Drop-in Hours (Please Visit!): Wednesdays from 2:15 - 5:30pm
 
 :::
+
+-->
 
 ## Required Resources
 
@@ -145,8 +148,8 @@ First and foremost...everything is free!
   + You'll generate *hash codes* at the end of each notebook and submit that hash code using a Google Form (see BrightSpace for the link)
 + **Exams:** We'll have two exams during the semester -- each one will have three parts.
 
-  + **Group Exam (Practice):** First meeting of exam week, random groups, can count for up to 10% of exam score but cannot hurt you.
-  + **Individual Exam (75% or 65%):** Similar to the group exam, but you're on your own this time.  
+  + **Group Exam (Practice):** First meeting of exam week, a practice exam with a random team.
+  + **Individual Exam (75%):** Similar to the group exam, but you're on your own this time.  
   + **Practical Exam (25%):** You'll work with a real data set and perform a scripted analysis using R/RStudio and building a Quarto Document.
 + **Final Exam:** The final exam will also come in two parts.
 
@@ -202,7 +205,7 @@ The use of AI, such as chatGPT or copilot, in MAT241 will be discussed in class,
 
 <div style="font-size:18pt">
 
-**Previewing Use of AI in MAT241:** AI use is permitted only for troubleshooting code you’ve written. 
+**Previewing Use of AI in MAT241:** AI use is generally permitted only for troubleshooting code you’ve written. 
 
 + In the case that AI is used, please plan to save and provide your transcript along with your submission. 
 + If AI use is suspected and a transcript is not provided on request, then an academic integrity inquiry will be submitted via the University’s formal channels and an investigation will determine the outcome.
